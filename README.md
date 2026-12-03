@@ -13,7 +13,7 @@ Built with PowerShell, Microsoft Graph and Python. Every script that changes som
 | Implementation and projects | [06-migration](06-migration) | File share scan against SharePoint limits, migration runbook |
 | Automation | all folders | PowerShell with Microsoft Graph, Exchange Online and Teams modules |
 | Security and governance | [03-security-governance](03-security-governance) | MFA Conditional Access in report-only, Purview sensitivity labels, DLP for Dutch patient numbers (BSN), readiness report |
-| AI and Copilot | [04-copilot](04-copilot) | Copilot rollout checklist, IT helpdesk agent for Copilot Studio |
+| AI and Copilot | [04-copilot](04-copilot) | Copilot rollout checklist, IT helpdesk agent built and tested in Copilot Studio |
 | Development | [05-power-automate-graph](05-power-automate-graph) | Approval flow design, Python and Graph licence cost report |
 | Documentation | [docs](docs), every README | Change record template, runbooks, a README per folder |
 
@@ -61,5 +61,5 @@ The Exchange Online and Microsoft Graph modules clash when loaded in the same Po
 | Test-SharePointMigrationReadiness.ps1 | yes, on a local folder (5,269 files) |
 | Get-UserSignInDiagnostics.ps1 | yes: account and MFA checks; sign-in log still empty in the new tenant |
 | licence_report.py | yes: app registration with application permissions; 21 unassigned licences, no disabled accounts holding one |
-| Copilot Studio agent | not built yet |
+| Copilot Studio agent | yes: built with a trial licence, all six test questions passed in the test chat; not published |
 | Power Automate flow | not built yet |
