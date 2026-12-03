@@ -8,11 +8,11 @@ Built with PowerShell, Microsoft Graph and Python. Every script that changes som
 
 | Area | Folder | Main items |
 | --- | --- | --- |
-| Microsoft 365 management | [01-identity-lifecycle](01-identity-lifecycle), [02-exchange-teams-sharepoint](02-exchange-teams-sharepoint) | Onboarding from CSV, offboarding in a safe order, shared mailboxes, standard Teams |
+| Microsoft 365 management | [01-identity-lifecycle](01-identity-lifecycle), [02-exchange-teams-sharepoint](02-exchange-teams-sharepoint) | Onboarding from CSV, offboarding in a safe order, shared mailboxes, standard Teams, sharing settings report |
 | Technical support | [07-support](07-support) | Sign-in diagnostics script, troubleshooting runbook |
 | Implementation and projects | [06-migration](06-migration) | File share scan against SharePoint limits, migration runbook |
 | Automation | all folders | PowerShell with Microsoft Graph, Exchange Online and Teams modules |
-| Security and governance | [03-security-governance](03-security-governance) | MFA Conditional Access in report-only, Purview sensitivity labels, readiness report |
+| Security and governance | [03-security-governance](03-security-governance) | MFA Conditional Access in report-only, Purview sensitivity labels, DLP for Dutch patient numbers (BSN), readiness report |
 | AI and Copilot | [04-copilot](04-copilot) | Copilot rollout checklist, IT helpdesk agent for Copilot Studio |
 | Development | [05-power-automate-graph](05-power-automate-graph) | Approval flow design, Python and Graph licence cost report |
 | Documentation | [docs](docs), every README | Change record template, runbooks, a README per folder |
@@ -54,8 +54,10 @@ The Exchange Online and Microsoft Graph modules clash when loaded in the same Po
 | New-SharedMailbox.ps1 | yes |
 | New-StandardTeam.ps1 | yes, after fixing an empty description and a Teams timeout |
 | Get-CopilotReadinessReport.ps1 | yes: found 3 public groups; MFA check fixed to flag accounts missing from Microsoft's report |
-| New-MfaConditionalAccessPolicy.ps1 | not yet |
-| New-SensitivityLabels.ps1 | not yet |
+| New-MfaConditionalAccessPolicy.ps1 | yes: created in report-only mode with a break-glass exclusion |
+| New-SensitivityLabels.ps1 | yes: four labels created and published |
+| New-PatientDataDlpPolicy.ps1 | yes: BSN policy created in simulation mode |
+| Get-SharingSettingsReport.ps1 | yes: found Anyone links allowed by default in a new tenant |
 | Test-SharePointMigrationReadiness.ps1 | yes, on a local folder (5,269 files) |
 | Get-UserSignInDiagnostics.ps1 | yes: account and MFA checks; sign-in log still empty in the new tenant |
 | licence_report.py | demo mode only |
