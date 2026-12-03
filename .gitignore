@@ -4,6 +4,8 @@
 migration-scan.csv
 report_*.csv
 demo_*.csv
+*_licences.csv
+*_disabled_with_licences.csv
 *.html
 
 # Secrets and local settings

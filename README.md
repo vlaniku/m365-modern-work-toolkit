@@ -60,6 +60,6 @@ The Exchange Online and Microsoft Graph modules clash when loaded in the same Po
 | Get-SharingSettingsReport.ps1 | yes: found Anyone links allowed by default in a new tenant |
 | Test-SharePointMigrationReadiness.ps1 | yes, on a local folder (5,269 files) |
 | Get-UserSignInDiagnostics.ps1 | yes: account and MFA checks; sign-in log still empty in the new tenant |
-| licence_report.py | demo mode only |
+| licence_report.py | yes: app registration with application permissions; 21 unassigned licences, no disabled accounts holding one |
 | Copilot Studio agent | not built yet |
 | Power Automate flow | not built yet |
