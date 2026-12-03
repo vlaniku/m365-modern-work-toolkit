@@ -1,0 +1,15 @@
+# Script output: may contain names and addresses from a real tenant
+*-report.csv
+*-log.csv
+migration-scan.csv
+report_*.csv
+demo_*.csv
+*.html
+
+# Secrets and local settings
+.env
+*.pfx
+
+# Python
+__pycache__/
+.venv/
