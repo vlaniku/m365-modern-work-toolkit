@@ -1,0 +1,19 @@
+m365-modern-work-toolkit/
+  compliance-evidence/
+    collector/
+      __init__.py      (empty file)
+      graph.py         (step 3)
+      checks.py        (step 4)
+      store.py         (step 5)
+    queries/
+      metrics.sql      (step 6)
+    tests/
+      test_checks.py   (step 7)
+    run.py             (step 5)
+    report.py          (step 8)
+    approved_guests.txt
+    requirements.txt
+    pytest.ini
+    .env.example
+    .gitignore
+    README.md
