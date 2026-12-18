@@ -16,7 +16,7 @@ Built with PowerShell, Microsoft Graph and Python. Every script that changes som
 | AI and Copilot | [04-copilot](04-copilot) | Copilot rollout checklist, IT helpdesk agent built and tested in Copilot Studio |
 | Development | [05-power-automate-graph](05-power-automate-graph) | New staff approval flow built and tested in Power Automate, Python and Graph licence cost report |
 | Documentation | [docs](docs), every README | Change record template, runbooks, a README per folder |
-| [08-compliance-evidence](08-compliance-evidence/): Python tool that collects evidence for four Microsoft 365 security controls, maps them to ISO 27001 and SOC 2, and stores every run with a SHA-256 hash for audit |
+| Compliance and audit evidence | [08-compliance-evidence](08-compliance-evidence/) | Python tool that checks four security controls, maps them to ISO 27001 and SOC 2, and stores every run with a SHA-256 hash for audit |
 
 ## Principles
 
