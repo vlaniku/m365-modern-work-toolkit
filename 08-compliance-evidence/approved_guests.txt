@@ -1,0 +1,2 @@
+# Guests approved by the tenant owner
+vullnet.laniku@student.uni-pr.edu
